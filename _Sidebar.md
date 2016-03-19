@@ -5,5 +5,6 @@
 * [[Instructional Videos]]
 * [[ReadMe]]
 * [[Understanding Components]]
+* [[Cookbook Guidance]]
 
 
