@@ -1,5 +1,3 @@
-<span>Cookbook Guidance</span>
-
 <span>The “Cookbook” documentation series aims to give developers answers to common Angular 2 implementation questions.</span>
 
 <span></span>
