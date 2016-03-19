@@ -5,7 +5,7 @@
 <span>We’ll have “cookbook chapters” for different feature areas such as  
 </span>
 
-*   <span>ARIA (marcy sutton)</span>
+*   <span>ARIA</span>
 *   <span>Data binding</span>
 *   <span>DI</span>
 *   <span>Http</span>
