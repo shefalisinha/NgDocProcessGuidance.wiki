@@ -28,7 +28,7 @@
 
 <span></span>
 
-<span>The voice should</span> <span class="c6">be terse</span><span> (much more terse than DevGuide) but friendly.</span>
+<span>The voice should</span> **be terse**<span> (much more terse than DevGuide) but friendly.</span>
 
 *   <span>Cut words … cut, cut, cut.</span>
 *   <span>Use short declarative sentences. Imperatives are good: “Use input properties”</span>
