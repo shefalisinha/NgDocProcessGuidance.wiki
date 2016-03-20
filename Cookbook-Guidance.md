@@ -14,7 +14,7 @@
 *   <span>Component communication</span>
 *   <span>Component and directive construction</span>
 *   <span>Component Router</span>
-*   <span>Setting the document title (Brad email based on</span> <span class="c14">[Ben post](https://www.google.com/url?q=http://www.bennadel.com/blog/3050-setting-the-window-document-title-in-angular-2-beta-9.htm&sa=D&ust=1458410079203000&usg=AFQjCNGL4WVAzfhAGwAoD9NIH39wyOxTZw)</span><span>)</span>
+*   <span>Setting the document title (Brad email based on</span> <span class="c14">[Ben post](http://www.bennadel.com/blog/3050-setting-the-window-document-title-in-angular-2-beta-9.htm&sa=D&ust=1458410079203000&usg=AFQjCNGL4WVAzfhAGwAoD9NIH39wyOxTZw)</span><span>)</span>
 
 <span></span>
 
