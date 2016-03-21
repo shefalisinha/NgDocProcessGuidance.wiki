@@ -48,11 +48,11 @@ How to write a Developer’s Guide topic page.
 
 # <span>Preparing to Write</span>
 
-1.  <span>Open the</span> <span class="c8">[Chapters folder](https://www.google.com/url?q=https://drive.google.com/open?id%3D0BxgtL8yFJbacfjJ6VHZ3ZmFGd2JiTktIM2tKMjRvUGdwdm9lU2o2dXFGQWlMUXVJU1pORXc&sa=D&ust=1458568840408000&usg=AFQjCNE2TEyfTQy5M9hghwVuFtRLX8i2ZA)</span><span>.</span>
+1.  <span>Open the</span> <span class="c8">[Chapters folder](https://drive.google.com/open?id%3D0BxgtL8yFJbacfjJ6VHZ3ZmFGd2JiTktIM2tKMjRvUGdwdm9lU2o2dXFGQWlMUXVJU1pORXc&sa=D&ust=1458568840408000&usg=AFQjCNE2TEyfTQy5M9hghwVuFtRLX8i2ZA)</span><span>.</span>
 2.  <span>Find your chapter.</span>
 3.  <span>If you can’t find it, make a new chapter</span>
 
-1.  <span>Right-click on the</span> <span class="c8">[Chapter Template doc](https://www.google.com/url?q=https://drive.google.com/open?id%3D1cXxrBHjjJZmxDATb1O8voVheH5Wn4uhwpHLFVvN-Tuk&sa=D&ust=1458568840410000&usg=AFQjCNHV-ui7T7M-QFlv6sZoBkL8YyacJQ)</span><span>.</span>
+1.  <span>Right-click on the</span> <span class="c8">[Chapter Template doc](https://drive.google.com/open?id%3D1cXxrBHjjJZmxDATb1O8voVheH5Wn4uhwpHLFVvN-Tuk&sa=D&ust=1458568840410000&usg=AFQjCNHV-ui7T7M-QFlv6sZoBkL8YyacJQ)</span><span>.</span>
 2.  <span>Select</span> <span class="c0">Make a copy</span><span> of the Chapter Template document.  </span>
 3.  <span>Rename the title of your document to the title of your chapter.</span>
 
@@ -115,7 +115,7 @@ How to write a Developer’s Guide topic page.
 
 <span></span>
 
-<span class="c0">V</span><span class="c0">ocabulary:</span><span> We must present a single set of terminology for concepts, processes, entities, etc. in the world of Angular.  We have a</span> <span class="c8">[glossary doc](https://www.google.com/url?q=https://docs.google.com/document/d/1ESeNs7u_2X5Mfz06B7n6Lw3gLtCW695ouzO-YXNTyew/edit%23heading%3Dh.u8is6ot6n9md&sa=D&ust=1458568840423000&usg=AFQjCNGFtRKnk_ekTGwFSm57WEpfhxBhnA)</span><span> with the canonical list of terms and definitions used throughout documentation.  Please read this before starting.  Feel free to add and amend terminology here, but request a review on your addition before considering it complete.</span><span> </span>
+<span class="c0">V</span><span class="c0">ocabulary:</span><span> We must present a single set of terminology for concepts, processes, entities, etc. in the world of Angular.  We have a</span> <span class="c8">[glossary doc](https://docs.google.com/document/d/1ESeNs7u_2X5Mfz06B7n6Lw3gLtCW695ouzO-YXNTyew/edit%23heading%3Dh.u8is6ot6n9md&sa=D&ust=1458568840423000&usg=AFQjCNGFtRKnk_ekTGwFSm57WEpfhxBhnA)</span><span> with the canonical list of terms and definitions used throughout documentation.  Please read this before starting.  Feel free to add and amend terminology here, but request a review on your addition before considering it complete.</span><span> </span>
 
 <span></span>
 
