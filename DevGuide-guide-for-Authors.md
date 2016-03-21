@@ -1,5 +1,3 @@
-Dev Guide guide for authors
-
 How to write a Developer’s Guide topic page.
 
 <span></span>
@@ -38,7 +36,7 @@ How to write a Developer’s Guide topic page.
 
 <span></span>
 
-<span>The</span> <span class="c18">primary</span> <span>reader has limited-to-no TypeScript experience but is willing to read examples in TypeScript and hopes to learn it.</span>
+<span>The</span> *primary* <span>reader has limited-to-no TypeScript experience but is willing to read examples in TypeScript and hopes to learn it.</span>
 
 <span></span>
 
