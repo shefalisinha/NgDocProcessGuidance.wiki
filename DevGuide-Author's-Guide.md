@@ -1,7 +1,5 @@
 Dev Guide guide for authors
 
-DRAFT
-
 How to write a Developer’s Guide topic page.
 
 <span></span>
