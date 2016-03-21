@@ -12,7 +12,7 @@ How to write a Developer’s Guide topic page.
 
 # <span>The Reader</span>
 
-<span>The Dev Guide has a target reader.</span> <span class="c0">You are not the target reader</span><span>. The target reader ...</span>
+<span>The Dev Guide has a target reader.</span> **You are not the target reader**<span>. The target reader ...</span>
 
 <span></span>
 
