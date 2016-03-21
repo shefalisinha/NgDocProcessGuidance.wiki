@@ -3,7 +3,7 @@
 
 **Ng Docs Process Guidance**
 * [[Instructional Videos]]
-* [[ReadMe]] ((https://github.com/angular/angular.io/blob/master/README.md))
+* [[ReadMe] (https://github.com/angular/angular.io/blob/master/README.md)] 
 * [[DevGuide guide for Authors]]
 * [[Understanding Components]]
 * [[Cookbook Guidance]]
