@@ -4,7 +4,7 @@
 **Ng Docs Process Guidance**
 * [[Instructional Videos]]
 * [[ReadMe]]
-* [[DevGuide Author's Guide]]
+* [[DevGuide guide for Authors]]
 * [[Understanding Components]]
 * [[Cookbook Guidance]]
 
