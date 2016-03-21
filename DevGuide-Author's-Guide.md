@@ -1,6 +1,6 @@
 <span>Dev Guide guide for authors</span>
 
-<span>DRAFT</span>
+DRAFT
 
 <span>How to write a Developer’s Guide topic page.</span>
 
