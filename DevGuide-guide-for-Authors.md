@@ -48,7 +48,7 @@ How to write a Developer’s Guide topic page.
 
 # <span>Preparing to Write</span>
 
-1.  <span>Open the</span> <span class="c8">[Chapters folder](https://drive.google.com/folderview?id=0BxgtL8yFJbacfjJ6VHZ3ZmFGd2JiTktIM2tKMjRvUGdwdm9lU2o2dXFGQWlMUXVJU1pORXc&usp=drive_web)</span><span>.</span>
+1.  <span>Prepare an outline - What is the raeders journey through your topic.  TOC is a linked TOC and here is where you lay your outline.  Lay it out o you know where you are going even if you keep tweaking it as you go along.  We strongly recommend have sample first, and then write content around it.  Develop them in parallel.   However, every chapter must have a sample.    Open the</span> <span class="c8">[Chapters folder](https://drive.google.com/folderview?id=0BxgtL8yFJbacfjJ6VHZ3ZmFGd2JiTktIM2tKMjRvUGdwdm9lU2o2dXFGQWlMUXVJU1pORXc&usp=drive_web)</span><span>.</span>
 2.  <span>Find your chapter.</span>
 3.  <span>If you can’t find it, make a new chapter</span>
 
