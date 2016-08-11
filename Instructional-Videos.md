@@ -1,4 +1,4 @@
-[![Angular Docs Website - Video 1]](https://drive.google.com/open?id=0B6SDUaDmXVmvZDhYd0hjVGk0aXc)
+[Angular Docs Website - Video 1](https://drive.google.com/open?id=0B6SDUaDmXVmvZDhYd0hjVGk0aXc)
 
 [![Angular Docs Website](http://i.imgur.com/Ot5DWAW.png)](https://youtu.be/StTqXEQ2l-Y?t=35s "Everything Is AWESOME")
 
