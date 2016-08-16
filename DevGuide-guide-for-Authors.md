@@ -46,15 +46,9 @@ How to write a Developer’s Guide topic page.
 
 <span>The reader probably has Angular 1 experience but we will not assume that and we should avoid references to Angular 1\. A serious mapping between the two products is a great idea but out of scope for the Dev Guide. If we decide that we really must compare an Angular 2 technique to something in Angular 1 we will should do so only in a brief aside.</span>
 
-# <span>Preparing to Write</span>
+# <span>Preparing an Outline</span>
 
-1.  <span>Prepare an outline - What is the readers journey through your topic.  TOC is a linked TOC and here is where you lay your outline.  Lay it out so you know where you are going even if you keep tweaking it as you go along.  We strongly recommend have sample first, and then write content around it.  Develop them in parallel.   However, every chapter must have a sample.    Open the</span> <span class="c8">[Chapters folder](https://drive.google.com/folderview?id=0BxgtL8yFJbacfjJ6VHZ3ZmFGd2JiTktIM2tKMjRvUGdwdm9lU2o2dXFGQWlMUXVJU1pORXc&usp=drive_web)</span><span>.</span>
-2.  <span>Find your chapter.</span>
-3.  <span>If you can’t find it, make a new chapter</span>
-
-1.  <span>Right-click on the</span> <span class="c8">[Chapter Template doc](https://docs.google.com/document/d/1cXxrBHjjJZmxDATb1O8voVheH5Wn4uhwpHLFVvN-Tuk/edit)</span><span>.</span>
-2.  <span>Select</span> <span class="c0">Make a copy</span><span> of the Chapter Template document.  </span>
-3.  <span>Rename the title of your document to the title of your chapter.</span>
+<span> What is the readers journey through your topic.  TOC is a linked TOC and here is where you lay your outline.  Lay it out so you know where you are going even if you keep tweaking it as you go along.  We strongly recommend have sample first, and then write content around it.  Develop them in parallel.   However, every chapter must have a sample. </span>
 
 <span></span>
 
