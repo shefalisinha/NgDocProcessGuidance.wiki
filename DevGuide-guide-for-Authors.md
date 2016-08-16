@@ -64,7 +64,7 @@ How to write a Developer’s Guide topic page.
 *   <span class="c0">Start</span> <span>from the most simple and compelling application problem and graduate to harder problems. The chapter is a winner if it seems like each new problem and solution is as easy as the one before.</span>
 *   <span class="c0">Avoid</span> <span>digression into corner cases and all the cool things that the feature can do. Until you find a clear and simple scenario for a capability, don’t try to explain it in the DevGuide. Ask an Angular core team member for help in finding that compelling scenario.</span>
 *   <span class="c0">Prefer</span> <span class="c18">problems+solutions</span><span> to</span> <span class="c18">concepts</span><span>. Let the concept emerge from the solution. Give the concept no more than the necessary “elevator pitch”.</span>
-*   <span class="c0">Do not</span> <span>start with architecture or technology</span>
+*   <span class="c0">Do not</span> <span>start with architecture or technology.</span>
 *   <span class="c0">Do not</span><span> </span><span>engage in lengthy architectural discussions unless your chapter is a chapter on architecture ( which few are).  
 
     It is ok to have</span> <span class="c0">an architectural review near the end</span> <span>in a clearly marked section for this purpose.  The reader can chose to opt out at that point. We’re trying to get the reader productive as quickly as possible and lots of theory up front gets in the way.</span>
