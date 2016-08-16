@@ -1,1 +1,1 @@
-Welcome to the NgDocProcessGuidance wiki!
+Welcome to the temporary home of the Guide to Create Angular Documents!
