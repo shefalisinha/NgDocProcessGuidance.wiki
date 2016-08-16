@@ -57,7 +57,6 @@ How to write a Developer’s Guide topic page.
 # <span>Chapter structure</span>
 
 *   <span>Begin with a</span> <span class="c0">high-level statement of purpose and value</span><span>. Readers must  know why they are reading this chapter within a sentence or two.</span>
-*   <span>Follow with a chapter</span> <span class="c0">road-map</span><span>. Readers should know what they will learn before they’ve scrolled the page. A finished roadmap should hyperlink to the chapter subsections.</span>
 *   <span class="c0">Tell a story</span><span> from start to finish.</span>
 *   <span>Speak</span> <span class="c0">conversationally</span><span>. We (the author and the reader) are traveling together through the story.</span>
 *   <span>The story should flow in</span> <span class="c0">small chunks</span><span>.</span>
