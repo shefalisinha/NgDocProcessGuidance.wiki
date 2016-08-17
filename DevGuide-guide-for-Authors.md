@@ -176,11 +176,11 @@ How to write a Developer’s Guide topic page.
 
 <span>One- or two-word centered labels are best</span>
 
-<span>The typeface for code is</span> <span>consolas</span><sup>[[k]](#cmnt11)</sup><sup>[[l]](#cmnt12)</sup>
+<span>The typeface for code is</span> <span>consolas</span>
 
-<span>The typeface for text is</span> <span>arial</span><sup>[[m]](#cmnt13)</sup>
+<span>The typeface for text is</span> <span>arial</span>
 
-<span>No trademarked images or icons</span>
+<span>No trademarked images, icons or content</span>
 
 <span></span>
 
@@ -232,30 +232,6 @@ How to write a Developer’s Guide topic page.
 
 <span></span>
 
-# <span>Chapter</span> <span>Statuses</span>
-
-1.  <span class="c10">Draft: You've started!</span>
-2.  <span class="c10">In Review: You've completed your content in TypeScript</span>
-3.  <span class="c10">User Validated: One or more novice reviewers have provided feedback on the chapter.</span>
-4.  <span class="c10">TypeScript Complete: Your reviewer and you agree content and flow are right.</span>
-5.  <span class="c10">JavaScript In Review: The JavaScript version is ready.</span>
-6.  <span class="c10">JavaScript Complete: Your reviewer and you agree content and flow are right.</span>
-7.  <span class="c10">Published.</span>
-
-<span></span>
-
-<span>We’ll start work on the Dart port as soon as the draft is TypeScript Complete.</span>
-
-## <span>Porting to the other languages</span>
-
-*   <span>Port your examples and their tests to JavaScript (ES5)</span>
-*   <span>Reform your doc for concerns of JS developers</span>
-*   <span>Dart version will be taken on by the Dart team</span>
-
-<span></span>
-
-<span></span>
-
 ## <span>Contributing and Conventions</span>
 
 <span>The angular.io project uses commit message conventions when it comes to contributions. The conventions are used in the AngularJS and the Angular 2 project. Tools are then used to generate changelogs for the project automatically. The commit message conventions can be found here:</span> <span class="c8">[https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#commit](https://www.google.com/url?q=https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md%23commit&sa=D&ust=1458568840452000&usg=AFQjCNGmcZM6uvBsEq9Pnccu--JgQGLB4w)</span>
@@ -272,7 +248,7 @@ How to write a Developer’s Guide topic page.
 
 ## <span>Asking Questions</span>
 
-<span>Please ask questions if you get stuck. If we haven’t already done so, ping</span> <span class="c8">[naomib@google.com](mailto:naomib@google.com)</span><span> (or</span> <span class="c8">[iminar@google.com](mailto:iminar@google.com)</span><span> from 08/25-08/30)</span> <span> to get added to the docs-authoring channel on Slack. Use Slack for asking for reviews, quick questions, and other communication with the core team members and writers who are working on the docs.</span>
+<span>Please ask questions if you get stuck. If we haven’t already done so, ping</span> <span class="c8">[naomib@google.com](mailto:naomib@google.com)</span><span> (or</span> <span class="c8">[iminar@google.com](mailto:iminar@google.com)</span><span>)</span> <span> to get added to the docs-authoring channel on Slack. Use Slack for asking for reviews, quick questions, and other communication with the core team members and writers who are working on the docs.</span>
 
 <span></span>
 
