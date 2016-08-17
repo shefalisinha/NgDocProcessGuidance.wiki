@@ -104,7 +104,7 @@ How to write a Developer’s Guide topic page.
 
 <span></span>
 
-<span class="c0">Programming Language:</span><span> Write your concepts and examples for a TypeScript audience first and then create the second version for JavaScript (ES5) later.  The Dart version will be written by Google folks on the Dart team once your TypeScript and ES5 versions are completed.</span>
+<span class="c0">Programming Language:</span><span> Write your concepts and examples for a TypeScript audience.  At a later date, a second version will be created for JavaScript.  The Dart version is being developed in parallel by a specific team.</span>
 
 <span></span>
 
