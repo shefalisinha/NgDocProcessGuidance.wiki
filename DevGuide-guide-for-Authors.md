@@ -76,7 +76,7 @@ How to write a Developer’s Guide topic page.
 
 *   <span>Conclude with a summary of</span> <span class="c0">key points/take-aways</span><span>.</span>
 *   <span>Point to the recommended</span> <span class="c0">next step</span> <span>in the learning path</span>
-*   <span>We encourage appending a separate “</span><span class="c0">Frequently Asked Questions</span><span>” section at the bottom of the chapter.</span>
+*   <span>We encourage ending with a “</span><span class="c0">Frequently Asked Questions</span><span>” section at the bottom of the chapter.</span>
 
 ## <span>Identifying Goals</span>
 
