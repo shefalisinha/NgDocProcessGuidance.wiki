@@ -234,7 +234,7 @@ How to write a Developer’s Guide topic page.
 
 ## <span>Contributing and Conventions</span>
 
-<span>The angular.io project uses commit message conventions when it comes to contributions. The conventions are used in the AngularJS and the Angular 2 project. Tools are then used to generate changelogs for the project automatically. The commit message conventions can be found here:</span> <span class="c8">[https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#commit](https://www.google.com/url?q=https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md%23commit&sa=D&ust=1458568840452000&usg=AFQjCNGmcZM6uvBsEq9Pnccu--JgQGLB4w)</span>
+<span>The angular.io project uses commit message conventions when it comes to contributions. The conventions are used in the AngularJS and the Angular 2 project. Tools are then used to generate changelogs for the project automatically. The commit message conventions can be found here:</span> <span class="c8">[https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#commit](https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md)</span>
 
 <span></span>
 
