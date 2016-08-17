@@ -108,7 +108,7 @@ How to write a Developer’s Guide topic page.
 
 <span></span>
 
-<span class="c0">V</span><span class="c0">ocabulary:</span><span> We must present a single set of terminology for concepts, processes, entities, etc. in the world of Angular.  We have a</span> <span class="c8">[glossary doc](https://docs.google.com/document/d/1ESeNs7u_2X5Mfz06B7n6Lw3gLtCW695ouzO-YXNTyew/edit%23heading%3Dh.u8is6ot6n9md&sa=D&ust=1458568840423000&usg=AFQjCNGFtRKnk_ekTGwFSm57WEpfhxBhnA)</span><span> with the canonical list of terms and definitions used throughout documentation.  Please read this before starting.  Feel free to add and amend terminology here, but request a review on your addition before considering it complete.</span><span> </span>
+<span class="c0">V</span><span class="c0">ocabulary:</span><span> We must present a single set of terminology for concepts, processes, entities, etc. in the world of Angular.  We have a</span> <span class="c8">[glossary doc](https://angular.io/docs/ts/latest/glossary.html)</span><span> with the canonical list of terms and definitions used throughout documentation.  Please read this before starting.  Feel free to add and amend terminology here, but request a review on your addition before considering it complete.</span><span> </span>
 
 <span></span>
 
