@@ -137,9 +137,9 @@ How to write a Developer’s Guide topic page.
 # <span class="c0">Writing Style</span><span> </span>
 
 *   <span class="c0">Prefer</span> <span>active voice. "Angular updates the DOM" is better than "The DOM gets updated" because it makes Angular feel less magical. Using specific components/services as the actor in your sentence is even better.</span>
-*   <span class="c0">Do</span><span> use "</span><span class="c0">we</span><span>" and "</span><span class="c0">us</span><span>"</span>
-*   <span>Prefer present tense</span><span>.</span><sup>[[g]](#cmnt7)</sup>
-*   <span class="c0">Avoid</span> <span>gendered languages – use they/them/their over he/she. A tool called "</span><span class="c8">[Alex](https://www.google.com/url?q=http://alexjs.com/&sa=D&ust=1458568840433000&usg=AFQjCNGPROG1dO9RDHgGg9Sx8cSlZ0u7-A)</span><span>" can help you find problems with gendered language.</span>
+*   <span class="c0">Do</span><span> use "</span><span class="c0">we</span><span>" and "</span><span class="c0">us.</span><span>"</span>
+*   <span>Prefer present tense</span><span>.</span>
+*   <span class="c0">Avoid</span> <span>gendered languages – use they/them/their over he/she. </span>
 *   <span class="c0">Avoid</span> <span class="c8">[weasel words](https://www.google.com/url?q=https://en.wikipedia.org/wiki/Weasel_word&sa=D&ust=1458568840434000&usg=AFQjCNEkeshphf51DZ0wiDaXgdUrYQyVQQ)</span><span> and clichés like "usually"</span><sup>[[h]](#cmnt8)</sup><sup>[[i]](#cmnt9)</sup><span> (describe how often, or when/why things differ), "it can be said that" (adds no meaning), and "probably" (weakens meaning). You can use</span> <span class="c8">[write-good](https://www.google.com/url?q=https://github.com/btford/write-good&sa=D&ust=1458568840434000&usg=AFQjCNGXTxMe6Um9LTbFeabweo-k_5o4KA)</span><span> to check for these problems.</span>
 *   <span>When writing recommendations for “best practices”,</span> <span>use the words</span><sup>[[j]](#cmnt10)</sup><span>:</span>
 
