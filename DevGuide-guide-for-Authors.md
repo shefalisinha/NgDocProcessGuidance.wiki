@@ -140,8 +140,8 @@ How to write a Developer’s Guide topic page.
 *   <span class="c0">Do</span><span> use "</span><span class="c0">we</span><span>" and "</span><span class="c0">us.</span><span>"</span>
 *   <span>Prefer present tense</span><span>.</span>
 *   <span class="c0">Avoid</span> <span>gendered languages – use they/them/their over he/she. </span>
-*   <span class="c0">Avoid</span> <span class="c8">[weasel words](https://www.google.com/url?q=https://en.wikipedia.org/wiki/Weasel_word&sa=D&ust=1458568840434000&usg=AFQjCNEkeshphf51DZ0wiDaXgdUrYQyVQQ)</span><span> and clichés like "usually"</span><sup>[[h]](#cmnt8)</sup><sup>[[i]](#cmnt9)</sup><span> (describe how often, or when/why things differ), "it can be said that" (adds no meaning), and "probably" (weakens meaning). You can use</span> <span class="c8">[write-good](https://www.google.com/url?q=https://github.com/btford/write-good&sa=D&ust=1458568840434000&usg=AFQjCNGXTxMe6Um9LTbFeabweo-k_5o4KA)</span><span> to check for these problems.</span>
-*   <span>When writing recommendations for “best practices”,</span> <span>use the words</span><sup>[[j]](#cmnt10)</sup><span>:</span>
+*   <span class="c0">Avoid</span> <span class="c8">[weasel words](https://en.wikipedia.org/wiki/Weasel_word)</span><span> and clichés like "usually"</span><span> (describe how often, or when/why things differ), "it can be said that" (adds no meaning), and "probably" (weakens meaning). You can use</span> <span class="c8">[write-good](https://github.com/btford/write-good)</span><span> to check for these problems.</span>
+*   <span>When writing recommendations for “best practices”,</span> <span>use the words</span><span>:</span>
 
 *   <span>“</span><span class="c0">Do</span><span>”  - should almost always follow; you better have a great reason not to</span>
 *   <span>“</span><span class="c0">Consider</span><span>” - strongly preferred; deviate when you have a decent reason</span>
@@ -160,7 +160,7 @@ How to write a Developer’s Guide topic page.
 
 <span class="c0">Languages names</span>
 
-<span>Always use the full name of a programing language, not its acronym. Write  “TypeScript” not “TS”.  Write “JavaScript”, not “JS” or “ES5”.  The acronyms “CSS” and “HTML” are ok.</span>
+<span>Always use the full name of a programming language, not its acronym. Write  “TypeScript” not “TS”.  Write “JavaScript”, not “JS” or “ES5”.  The acronyms “CSS” and “HTML” are ok.</span>
 
 <span class="c0"></span>
 
