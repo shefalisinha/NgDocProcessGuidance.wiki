@@ -124,13 +124,9 @@ How to write a Developer’s Guide topic page.
 
 <span>For each concept</span>
 
-*   <span>Use asides</span><sup>[[a]](#cmnt1)</sup><sup>[[b]](#cmnt2)</sup><span> to:</span>
+*   <span>Use asides to describe the</span> <span class="c0">[additional] benefits</span><span> users get by following these recommendations</span>
 
-*   <span>I</span><span class="c2">ntroduce theory</span><sup>[[c]](#cmnt3)</sup><span class="c2"> to explain goals</span><span> </span>
-*   <span>T</span><span class="c2">alk about why Angular is designed this way</span><span> </span><sup>[[d]](#cmnt4)</sup><sup>[[e]](#cmnt5)</sup>
-*   <span class="c0">Describe the</span> <span class="c0">[additional] benefits</span><span> users get by following these recommendations</span>
-
-*   <span class="c2">Conclude with an example to make the concepts concrete</span><span>. Start with an example</span><sup>[[f]](#cmnt6)</sup><span> to make the problem concrete.</span>
+*   <span class="c2">Start with an example</span><span> to make the problem concrete.</span>
 
 <span></span>
 
